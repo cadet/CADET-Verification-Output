@@ -1,0 +1,67 @@
+{
+  "benchmark": "LRMP_reqSMA_4comp_benchmark1_DG",
+  "setting": "LRMP_reqSMA_4comp_benchmark1",
+  "n_reruns": 2,
+  "n_jobs": 1,
+  "builds": {
+    "master": {
+      "cadet_path": "/home/runner/work/CADET-Verification/CADET-Verification/builds/master",
+      "cadet_version": "6.0.0a5",
+      "cadet_commit_hash": "76a2a89875bb3ee3ef0d889acb0254b21af7918b",
+      "build": {
+        "ref": "master",
+        "commit": "76a2a89875bb3ee3ef0d889acb0254b21af7918b",
+        "eigen_repository": "https://gitlab.com/libeigen/eigen.git",
+        "eigen_branch": "5.0",
+        "eigen_commit": "bc3b39870ecb690a623a3f49149a358b95c5781d",
+        "compiler": "g++ (Ubuntu 14.3.0-14ubuntu1) 14.3.0",
+        "cmake_flags": "-DCMAKE_BUILD_TYPE=Release -DENABLE_TESTS=OFF -DNUM_MAX_AD_DIRS=161",
+        "runner": "Linux-X64"
+      }
+    }
+  },
+  "series": {
+    "master, eigenLU": {
+      "build": "master",
+      "variant": "eigenLU",
+      "convergence_file": "master/convergence_LRMP_reqSMA_4comp_benchmark1_eigenLU.json",
+      "idas_abstol": 1e-10,
+      "reference": "None",
+      "ax_methods": 3,
+      "ax_discs": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "par_methods": null,
+      "par_discs": null,
+      "rad_methods": null,
+      "rad_discs": null
+    },
+    "master, blockElim": {
+      "build": "master",
+      "variant": "blockElim",
+      "convergence_file": "master/convergence_LRMP_reqSMA_4comp_benchmark1_blockElim.json",
+      "idas_abstol": 1e-10,
+      "reference": "None",
+      "ax_methods": 3,
+      "ax_discs": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "par_methods": null,
+      "par_discs": null,
+      "rad_methods": null,
+      "rad_discs": null
+    }
+  }
+}

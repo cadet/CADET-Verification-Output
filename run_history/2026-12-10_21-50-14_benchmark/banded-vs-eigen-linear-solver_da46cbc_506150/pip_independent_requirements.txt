@@ -1,3 +1,0 @@
-CADET-RDM==1.2.0
-keyrings.alt==5.0.2
-pip==26.3
