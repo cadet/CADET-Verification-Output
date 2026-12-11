@@ -1,0 +1,14 @@
+{
+  "output_repo_commit_message": "Performance benchmark, linear_solver_fv, GitHub runner; ",
+  "output_repo_branch": "2026-12-11_14-55-38_benchmark/banded-vs-eigen-linear-solver_8aa21d1_541ef0",
+  "output_repo_commit_hash": "79e5c1fc8cf52caac2debc10fd33e9b0509ffe51",
+  "project_repo_branch": "benchmark/banded-vs-eigen-linear-solver",
+  "project_repo_commit_hash": "8aa21d11de3511bd8ab5bb9bc7e78401fc26b201",
+  "project_repo_directory_name": "verification",
+  "project_repo_remotes": [
+    "https://github.com/cadet/CADET-Verification.git"
+  ],
+  "python_sys_args": "['scripts/publish_benchmark.py', '--artifacts', '/home/runner/work/CADET-Verification/CADET-Verification/results', '--study', 'linear_solver_fv', '--branch-name', 'benchmark/banded-vs-eigen-linear-solver', '--push', '--commit-message', 'Performance benchmark, linear_solver_fv, GitHub runner']",
+  "tags": "",
+  "options_hash": null
+}
