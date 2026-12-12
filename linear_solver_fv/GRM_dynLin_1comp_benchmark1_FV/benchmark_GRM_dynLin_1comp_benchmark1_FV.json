@@ -1,0 +1,118 @@
+{
+  "benchmark": "GRM_dynLin_1comp_benchmark1_FV",
+  "setting": "GRM_dynLin_1comp_benchmark1",
+  "n_reruns": 3,
+  "n_jobs": 1,
+  "builds": {
+    "master": {
+      "cadet_path": "/home/runner/work/CADET-Verification/CADET-Verification/builds/master",
+      "cadet_version": "6.0.0a5",
+      "cadet_commit_hash": "b8486b5f947f5a709360e951b07d5aab6763312f",
+      "build": {
+        "ref": "master",
+        "commit": "b8486b5f947f5a709360e951b07d5aab6763312f",
+        "eigen_repository": "https://gitlab.com/libeigen/eigen.git",
+        "eigen_branch": "5.0",
+        "eigen_commit": "bc3b39870ecb690a623a3f49149a358b95c5781d",
+        "compiler": "g++ (Ubuntu 14.3.0-14ubuntu1.1) 14.3.0",
+        "cmake_flags": "-DCMAKE_BUILD_TYPE=Release -DENABLE_TESTS=OFF -DNUM_MAX_AD_DIRS=161",
+        "runner": "Linux-X64"
+      }
+    }
+  },
+  "series": {
+    "master, arrowHeadFV": {
+      "build": "master",
+      "variant": "arrowHeadFV",
+      "convergence_file": "master/convergence_GRM_dynLin_1comp_benchmark1_arrowHeadFV.json",
+      "idas_abstol": 1e-12,
+      "reference": "CASEMA_reference/GRM_dynLin_1comp_benchmark1.h5",
+      "ax_methods": 0,
+      "ax_discs": [
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024
+      ],
+      "par_methods": 0,
+      "par_discs": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "rad_methods": null,
+      "rad_discs": null
+    },
+    "master, eigenLU": {
+      "build": "master",
+      "variant": "eigenLU",
+      "convergence_file": "master/convergence_GRM_dynLin_1comp_benchmark1_eigenLU.json",
+      "idas_abstol": 1e-12,
+      "reference": "CASEMA_reference/GRM_dynLin_1comp_benchmark1.h5",
+      "ax_methods": 0,
+      "ax_discs": [
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024
+      ],
+      "par_methods": 0,
+      "par_discs": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "rad_methods": null,
+      "rad_discs": null
+    },
+    "master, blockElim": {
+      "build": "master",
+      "variant": "blockElim",
+      "convergence_file": "master/convergence_GRM_dynLin_1comp_benchmark1_blockElim.json",
+      "idas_abstol": 1e-12,
+      "reference": "CASEMA_reference/GRM_dynLin_1comp_benchmark1.h5",
+      "ax_methods": 0,
+      "ax_discs": [
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024
+      ],
+      "par_methods": 0,
+      "par_discs": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "rad_methods": null,
+      "rad_discs": null
+    }
+  }
+}
