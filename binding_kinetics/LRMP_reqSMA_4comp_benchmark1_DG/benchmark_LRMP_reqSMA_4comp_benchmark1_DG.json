@@ -1,0 +1,125 @@
+{
+  "benchmark": "LRMP_reqSMA_4comp_benchmark1_DG",
+  "setting": "LRMP_reqSMA_4comp_benchmark1",
+  "n_reruns": 1,
+  "n_jobs": 1,
+  "builds": {
+    "master": {
+      "cadet_path": "/home/runner/work/CADET-Verification/CADET-Verification/builds/master",
+      "cadet_version": "6.0.0a5",
+      "cadet_commit_hash": "c29c56f10ec68df7b559faa38f337d74343f3443",
+      "build": {
+        "ref": "master",
+        "commit": "c29c56f10ec68df7b559faa38f337d74343f3443",
+        "eigen_repository": "https://gitlab.com/libeigen/eigen.git",
+        "eigen_branch": "5.0",
+        "eigen_commit": "bc3b39870ecb690a623a3f49149a358b95c5781d",
+        "compiler": "g++ (Ubuntu 14.3.0-14ubuntu1.1) 14.3.0",
+        "cmake_flags": "-DCMAKE_BUILD_TYPE=Release -DENABLE_TESTS=OFF -DNUM_MAX_AD_DIRS=161",
+        "runner": "Linux-X64"
+      }
+    }
+  },
+  "series": {
+    "master, reqBnd": {
+      "build": "master",
+      "variant": "reqBnd",
+      "convergence_file": "master/convergence_LRMP_reqSMA_4comp_benchmark1_reqBnd.json",
+      "idas_abstol": 1e-10,
+      "reference": "its own finest level",
+      "ax_methods": 3,
+      "ax_discs": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "par_methods": null,
+      "par_discs": null,
+      "rad_methods": null,
+      "rad_discs": null
+    },
+    "master, dynBnd1e-2": {
+      "build": "master",
+      "variant": "dynBnd1e-2",
+      "convergence_file": "master/convergence_LRMP_reqSMA_4comp_benchmark1_dynBnd1e-2.json",
+      "idas_abstol": 1e-10,
+      "reference": "finest level of series reqBnd",
+      "ax_methods": 3,
+      "ax_discs": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "par_methods": null,
+      "par_discs": null,
+      "rad_methods": null,
+      "rad_discs": null
+    },
+    "master, dynBnd1e0": {
+      "build": "master",
+      "variant": "dynBnd1e0",
+      "convergence_file": "master/convergence_LRMP_reqSMA_4comp_benchmark1_dynBnd1e0.json",
+      "idas_abstol": 1e-10,
+      "reference": "finest level of series reqBnd",
+      "ax_methods": 3,
+      "ax_discs": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "par_methods": null,
+      "par_discs": null,
+      "rad_methods": null,
+      "rad_discs": null
+    },
+    "master, dynBnd1e2": {
+      "build": "master",
+      "variant": "dynBnd1e2",
+      "convergence_file": "master/convergence_LRMP_reqSMA_4comp_benchmark1_dynBnd1e2.json",
+      "idas_abstol": 1e-10,
+      "reference": "finest level of series reqBnd",
+      "ax_methods": 3,
+      "ax_discs": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "par_methods": null,
+      "par_discs": null,
+      "rad_methods": null,
+      "rad_discs": null
+    },
+    "master, dynBnd1e4": {
+      "build": "master",
+      "variant": "dynBnd1e4",
+      "convergence_file": "master/convergence_LRMP_reqSMA_4comp_benchmark1_dynBnd1e4.json",
+      "idas_abstol": 1e-10,
+      "reference": "finest level of series reqBnd",
+      "ax_methods": 3,
+      "ax_discs": [
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "par_methods": null,
+      "par_discs": null,
+      "rad_methods": null,
+      "rad_discs": null
+    }
+  }
+}
