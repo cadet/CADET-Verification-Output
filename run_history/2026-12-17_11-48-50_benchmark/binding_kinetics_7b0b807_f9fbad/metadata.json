@@ -1,0 +1,14 @@
+{
+  "output_repo_commit_message": "Performance benchmark, binding_kinetics, GitHub runner; ",
+  "output_repo_branch": "2026-12-17_11-48-50_benchmark/binding_kinetics_7b0b807_f9fbad",
+  "output_repo_commit_hash": "b65e232edc4b4db3b6395e03a5e51a25b65065ce",
+  "project_repo_branch": "benchmark/binding_kinetics",
+  "project_repo_commit_hash": "7b0b807767ac85b7bd17485bd0340909ad13c2f0",
+  "project_repo_directory_name": "verification",
+  "project_repo_remotes": [
+    "https://github.com/cadet/CADET-Verification.git"
+  ],
+  "python_sys_args": "['scripts/publish_benchmark.py', '--artifacts', '/home/runner/work/CADET-Verification/CADET-Verification/results', '--study', 'binding_kinetics', '--branch-name', 'benchmark/binding_kinetics', '--push', '--commit-message', 'Performance benchmark, binding_kinetics, GitHub runner']",
+  "tags": "",
+  "options_hash": null
+}
